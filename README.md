@@ -4,7 +4,7 @@ Pro Edit is a Windows program for wedding and event video editors. It synchronis
 
 **[Free 5-day test: download from the website](https://ahadalifilms.netlify.app/en/software/)** (no payment, card or code)
 
-**[Full version: download the installer](https://github.com/abdulahadqezvini-star/proedit-download/releases/latest)** (activation code required)
+**[Full version: download from the website](https://ahadalifilms.netlify.app/en/software/)** (activation code required)
 
 ## What it does
 
@@ -41,7 +41,7 @@ Get your full version code on WhatsApp: [+994 51 338 71 00](https://wa.me/994513
 
 ## Installing the full version
 
-1. Download `AhadAliFilms-ProEdit-1.0-Setup.exe`.
-2. Close Premiere Pro and run the file.
+1. Download the ZIP from the [website](https://ahadalifilms.netlify.app/en/software/) and extract it.
+2. Close Premiere Pro and run `Setup.exe`.
 3. Choose your language, read and accept the agreement, and install.
 4. Open Pro Edit and enter your name, phone number and activation code.
