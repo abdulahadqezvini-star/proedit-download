@@ -2,7 +2,9 @@
 
 Pro Edit is a Windows program for wedding and event video editors. It synchronises footage from several cameras to the master audio recording automatically and gives you a ready Premiere Pro timeline.
 
-**[Download the installer](https://github.com/abdulahadqezvini-star/proedit-download/releases/latest)**
+**[Free 5-day test: download from the website](https://ahadalifilms.netlify.app/en/software/)** (no payment, card or code)
+
+**[Full version: download the installer](https://github.com/abdulahadqezvini-star/proedit-download/releases/latest)** (activation code required)
 
 ## What it does
 
@@ -23,21 +25,21 @@ Synchronisation of silent drone clips is still being worked on. It may not work,
 
 - Windows 10 or 11 (64-bit)
 - Adobe Premiere Pro (separate licence, not included)
-- Internet connection for activation
+- Internet connection to activate the full version
 - One activation code works on one computer only
 
 ## Price and activation code
 
-The program does not run without an activation code.
+The free 5-day test includes every feature and needs no code. It is a separate download on the [website](https://ahadalifilms.netlify.app/en/software/). The full version needs an activation code.
 
 | Licence | Price |
 |---|---|
-| 14-day trial | 10 AZN |
+| 5-day test | Free |
 | Full version | 35 AZN (later updates are free) |
 
-Get your code on WhatsApp: [+994 51 338 71 00](https://wa.me/994513387100)
+Get your full version code on WhatsApp: [+994 51 338 71 00](https://wa.me/994513387100)
 
-## Installation
+## Installing the full version
 
 1. Download `AhadAliFilms-ProEdit-1.0-Setup.exe`.
 2. Close Premiere Pro and run the file.
